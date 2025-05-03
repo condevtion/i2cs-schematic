@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "I2CSensors")(type "KiCad")(uri "${KIPRJMOD}/I2CSensors.kicad_sym")(options "")(descr ""))
+)

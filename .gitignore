@@ -6,6 +6,7 @@
 *.sch-bak
 *-save.pro
 *-save.kicad_pcb
+*.bak
 fp-info-cache
 
 # Gerber
