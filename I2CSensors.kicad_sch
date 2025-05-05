@@ -10,6 +10,456 @@
 		(rev "1")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x09_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x09_Pin"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x09, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x09_Pin_1_1"
+				(rectangle
+					(start 0.8636 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 10.16) (xy 0.8636 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 7.62) (xy 0.8636 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -10.16) (xy 0.8636 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 10.16 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -131,6 +581,155 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
 					(name "~"
 						(effects
 							(font
@@ -1262,12 +1861,60 @@
 		(uuid "d7456cad-8728-4378-b1ee-d6da149859b9")
 	)
 	(no_connect
+		(at 90.17 160.02)
+		(uuid "0a06f510-bb22-418b-b930-34b0d9a5d144")
+	)
+	(no_connect
+		(at 90.17 162.56)
+		(uuid "182663c6-4873-46a3-8af2-809227b3c88b")
+	)
+	(no_connect
 		(at 105.41 60.96)
 		(uuid "36dc2516-1133-4798-bb8e-91f368804e9d")
 	)
 	(no_connect
+		(at 114.3 162.56)
+		(uuid "3e81384a-32a8-4ecf-ba65-944579fa92a7")
+	)
+	(no_connect
+		(at 114.3 152.4)
+		(uuid "408956eb-2350-473b-8480-82d23f6706d1")
+	)
+	(no_connect
+		(at 90.17 157.48)
+		(uuid "477649be-2fb7-48a0-9ec2-0ae7ff9b3802")
+	)
+	(no_connect
+		(at 90.17 154.94)
+		(uuid "4c1c6116-3ad9-4842-b7ee-54ea1fd879a0")
+	)
+	(no_connect
+		(at 90.17 165.1)
+		(uuid "788909cf-d034-4532-8be0-2fa816caae6e")
+	)
+	(no_connect
 		(at 105.41 63.5)
 		(uuid "7a815ef5-ee83-43cb-9b55-e611e5d5e355")
+	)
+	(no_connect
+		(at 114.3 165.1)
+		(uuid "9abe66db-7e66-4334-b022-9dae3ab3674e")
+	)
+	(no_connect
+		(at 114.3 157.48)
+		(uuid "c1740327-302d-4ba5-a30b-e9068d70ab4e")
+	)
+	(no_connect
+		(at 114.3 160.02)
+		(uuid "cb4776b6-9b4d-4a02-a842-28d9503858c8")
+	)
+	(no_connect
+		(at 90.17 152.4)
+		(uuid "e908c02a-1c35-46dc-8f89-e43b6d05767c")
+	)
+	(no_connect
+		(at 114.3 154.94)
+		(uuid "e9700bef-94b2-4eea-b6ab-4eda5e3b7f72")
 	)
 	(wire
 		(pts
@@ -1288,6 +1935,16 @@
 			(type default)
 		)
 		(uuid "0c3b8246-f977-4e28-870f-7828f7789b08")
+	)
+	(wire
+		(pts
+			(xy 90.17 149.86) (xy 91.44 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ebf5ecf-a61a-4e8a-8c8a-aa3a2ba848a5")
 	)
 	(wire
 		(pts
@@ -1431,6 +2088,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 167.64) (xy 119.38 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "624038c0-184f-4dcc-9a40-176b313261bf")
+	)
+	(wire
+		(pts
 			(xy 149.86 63.5) (xy 149.86 68.58)
 		)
 		(stroke
@@ -1508,6 +2175,16 @@
 			(type default)
 		)
 		(uuid "7a5ab270-5393-4ec8-98e1-64e35cf2bfe2")
+	)
+	(wire
+		(pts
+			(xy 99.06 167.64) (xy 90.17 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bd0c2d8-baf1-4d84-95ed-d59e20b9aa9a")
 	)
 	(wire
 		(pts
@@ -1641,6 +2318,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 170.18) (xy 119.38 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e066d5e9-8cee-4718-9088-eafd5ecafd40")
+	)
+	(wire
+		(pts
 			(xy 124.46 63.5) (xy 130.81 63.5)
 		)
 		(stroke
@@ -1688,6 +2375,36 @@
 			(type default)
 		)
 		(uuid "f326fb6e-7e6e-4c96-aa4a-602130b1eddb")
+	)
+	(wire
+		(pts
+			(xy 99.06 170.18) (xy 90.17 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7249c22-113a-4139-8f06-adca96623db2")
+	)
+	(wire
+		(pts
+			(xy 114.3 149.86) (xy 115.57 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7e39173-608c-4b95-9fdb-d283b0f8c955")
+	)
+	(wire
+		(pts
+			(xy 91.44 149.86) (xy 91.44 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa1daf38-8e7a-4eb7-b516-b69fb58e6aff")
 	)
 	(wire
 		(pts
@@ -1749,6 +2466,16 @@
 		)
 		(uuid "32345395-c817-4765-8e69-63714079d9e3")
 	)
+	(label "SCL"
+		(at 119.38 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3387af6f-70b0-4b1a-af14-374ca576124f")
+	)
 	(label "SDA"
 		(at 88.9 113.03 0)
 		(effects
@@ -1789,6 +2516,16 @@
 		)
 		(uuid "5a5eba7a-549d-4277-b0b9-d0f89d6e5cb5")
 	)
+	(label "PS_INT"
+		(at 99.06 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "73f95abf-17cc-4d97-b7eb-152e0a355668")
+	)
 	(label "SCL"
 		(at 124.46 63.5 0)
 		(effects
@@ -1798,6 +2535,16 @@
 			(justify left bottom)
 		)
 		(uuid "7bd3ca4c-57dc-476a-a233-1dbca00566ef")
+	)
+	(label "ALS_INT"
+		(at 99.06 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "888b84f0-1513-492f-8e4b-fe5094c50f85")
 	)
 	(label "SDA"
 		(at 154.94 66.04 180)
@@ -1828,6 +2575,16 @@
 			(justify left bottom)
 		)
 		(uuid "e4afc287-77d8-4b7b-a94d-944caaefc9e0")
+	)
+	(label "SDA"
+		(at 119.38 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e89c7b9e-299b-4f69-ac6c-c6351a52b75f")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -1956,6 +2713,72 @@
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 91.44 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14dde9a8-7104-40cf-95b9-696d32b7e3c2")
+		(property "Reference" "#PWR028"
+			(at 91.44 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 91.44 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 91.44 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c3bd93b-4725-4017-8fbb-d861f44656d7")
+		)
+		(instances
+			(project "I2CSensors"
+				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -2226,6 +3049,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x09_Pin")
+		(at 85.09 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2139c2da-ca87-46ab-84c8-a613c3884f8a")
+		(property "Reference" "J1"
+			(at 85.725 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Top"
+			(at 85.725 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
+			(at 85.09 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300911121.pdf"
+			(at 85.09 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Connector Header"
+			(at 85.09 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 85.09 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "61300911121"
+			(at 85.09 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "25f15320-6dfa-4ecf-9219-c460d2148ee9")
+		)
+		(pin "5"
+			(uuid "8ec8ec17-eace-4e4c-a100-32e7d8c3c698")
+		)
+		(pin "1"
+			(uuid "b48b2b5a-262a-44b9-9355-21d72e1ce2b0")
+		)
+		(pin "7"
+			(uuid "eb7cf7f6-6089-4863-9e98-66f56e44d791")
+		)
+		(pin "3"
+			(uuid "1f921def-e86b-4847-8865-5907b400545b")
+		)
+		(pin "9"
+			(uuid "7219aedd-1289-4f10-abc9-4133da220528")
+		)
+		(pin "6"
+			(uuid "f4fd47ea-46f8-45b9-a763-9a6658f6728e")
+		)
+		(pin "2"
+			(uuid "c91a62c1-dac1-47e0-a3e5-4957034f3d74")
+		)
+		(pin "8"
+			(uuid "e8625993-7c80-4bae-878b-08dbddd5a387")
+		)
+		(instances
+			(project ""
+				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 95.25 106.68 0)
 		(unit 1)
@@ -2235,7 +3165,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "263921cc-8801-4e6e-b8a3-691e765b74dc")
-		(property "Reference" "R3"
+		(property "Reference" "R2"
 			(at 97.79 105.4099 0)
 			(effects
 				(font
@@ -2307,7 +3237,7 @@
 		(instances
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R3")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2918,7 +3848,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a56932d-de81-4963-a04a-00b3e0259d6b")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 81.28 105.4099 0)
 			(effects
 				(font
@@ -2990,7 +3920,7 @@
 		(instances
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -3753,7 +4683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9922ba24-67e9-43f8-a12a-77c4fca562b0")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 116.84 125.7299 0)
 			(effects
 				(font
@@ -3825,7 +4755,7 @@
 		(instances
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R4")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3892,6 +4822,113 @@
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x09_Pin")
+		(at 109.22 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac528a3e-3930-4300-bc26-e4021d240042")
+		(property "Reference" "J2"
+			(at 109.855 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Bottom"
+			(at 109.855 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
+			(at 109.22 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300911121.pdf"
+			(at 109.22 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Connector Header"
+			(at 109.22 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 109.22 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "61300911121"
+			(at 109.22 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "98bf0eab-e54e-4c25-adb8-58f39a49586f")
+		)
+		(pin "5"
+			(uuid "5e043ac9-eaf6-4e1c-9dfc-c589b9b01207")
+		)
+		(pin "1"
+			(uuid "6783fe0a-ad19-4bf5-a572-dd988df5a83a")
+		)
+		(pin "7"
+			(uuid "455137e3-9b6e-4448-82a4-5d5d5372fae5")
+		)
+		(pin "3"
+			(uuid "83fe915b-f3a3-4692-aab9-3aba73db23b3")
+		)
+		(pin "9"
+			(uuid "cba0af13-3e84-4f16-a4a6-3ba725fd4625")
+		)
+		(pin "6"
+			(uuid "9714001d-55ac-40f3-89c9-30312c21ce4f")
+		)
+		(pin "2"
+			(uuid "a33bc1f5-4993-4f4b-9187-ff5908084897")
+		)
+		(pin "8"
+			(uuid "35198b48-d2ed-4271-af3b-f5c3c7febf38")
+		)
+		(instances
+			(project "I2CSensors"
+				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3973,7 +5010,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b36d82df-8519-424d-976e-fb0101df3d3e")
-		(property "Reference" "R5"
+		(property "Reference" "R4"
 			(at 137.16 105.4099 0)
 			(effects
 				(font
@@ -4045,7 +5082,7 @@
 		(instances
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R5")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -4250,7 +5287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:FerriteBead")
 		(at 194.31 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4259,8 +5296,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2e976f5-6a96-4045-a902-4d7d32bea3e3")
-		(property "Reference" "R1"
-			(at 196.85 53.3399 0)
+		(property "Reference" "FB1"
+			(at 198.12 53.2891 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4268,8 +5305,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100"
-			(at 196.85 55.8799 0)
+		(property "Value" "100Ohms @ 100MHz"
+			(at 198.12 55.8291 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4277,7 +5314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
 			(at 192.532 54.61 90)
 			(effects
 				(font
@@ -4286,7 +5323,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEY0R00V"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=digikey"
 			(at 194.31 54.61 0)
 			(effects
 				(font
@@ -4295,7 +5332,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "±5%, 1/8W Thick Film Chip Resistor, Automotive, AEC-Q200"
+		(property "Description" "Power Line Ferrite Bead 4A 20mOhm"
 			(at 194.31 54.61 0)
 			(effects
 				(font
@@ -4304,7 +5341,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Panasonic Electronic Components"
+		(property "Manufacturer" "TDK Corporation"
 			(at 194.31 54.61 0)
 			(effects
 				(font
@@ -4313,7 +5350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "ERJ-6GEYJ101V"
+		(property "Part Number" "MPZ2012S101AT000"
 			(at 194.31 54.61 0)
 			(effects
 				(font
@@ -4331,7 +5368,74 @@
 		(instances
 			(project ""
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R1")
+					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 149.86 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbd83162-b7ce-4efa-bb76-9f10c34146ec")
+		(property "Reference" "#PWR027"
+			(at 121.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 149.8599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25f4379d-a0bc-449d-aa0a-846fe28f7b52")
+		)
+		(instances
+			(project "I2CSensors"
+				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4479,7 +5583,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ef947f0b-26b6-4eff-954b-f2497578331e")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 116.84 116.8399 0)
 			(effects
 				(font
@@ -4551,7 +5655,7 @@
 		(instances
 			(project "I2CSensors"
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
