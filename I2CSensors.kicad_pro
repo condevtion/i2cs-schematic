@@ -238,12 +238,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "power_pin_not_driven|1930400|609600|f4a86343-6009-49eb-a6c7-d7a304a3ab96|00000000-0000-0000-0000-000000000000|/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7|/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },

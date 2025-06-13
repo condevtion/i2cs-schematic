@@ -4706,6 +4706,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 194.31 60.96 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9294d745-2efd-4933-b998-383d5a30b50a")
+		(property "Reference" "#FLG03"
+			(at 196.215 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 198.12 60.452 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 194.31 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b6a379b4-1418-439c-9495-10ceaad94853")
+		)
+		(instances
+			(project "I2CSensors"
+				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 69.85 77.47 0)
 		(unit 1)
@@ -5350,7 +5417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfefc32c-c566-4b96-99b2-2372dea59f93")
-		(property "Reference" "JP1"
+		(property "Reference" "J3"
 			(at 116.84 116.8399 90)
 			(effects
 				(font
@@ -5404,7 +5471,7 @@
 		(instances
 			(project ""
 				(path "/f60cabaf-831a-4f66-a5e4-11ca6c8f27e7"
-					(reference "JP1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
