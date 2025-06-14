@@ -129,7 +129,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 2.413 0 0)
+			(at -2.413 0 0)
 			(layer "F.SilkS")
 			(uuid "5e863eae-0057-431f-9bb1-113529076b3c")
 			(effects
@@ -2228,7 +2228,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 2.794 0 0)
+			(at -2.794 0 0)
 			(layer "F.SilkS")
 			(uuid "5f348255-3977-4327-a5e0-4881b34ce9a2")
 			(effects
@@ -3289,7 +3289,7 @@
 		(descr "Inductor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "inductor")
 		(property "Reference" "FB1"
-			(at 2.794 0 0)
+			(at -2.794 0 0)
 			(layer "F.SilkS")
 			(uuid "a673fbe7-7eb7-4a14-8355-c6343ef1715b")
 			(effects
