@@ -13,6 +13,9 @@ fp-info-cache
 gerber/
 I2CS.zip
 
+# BOM
+*.xlsx
+
 # VIM Swap
 [._]*.s[a-v][a-z]
 [._]*.sw[a-p]

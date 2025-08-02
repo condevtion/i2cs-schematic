@@ -15,6 +15,7 @@
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
+		(13 "F.Paste" user)
 		(5 "F.SilkS" user "F.Silkscreen")
 		(1 "F.Mask" user)
 		(3 "B.Mask" user)
@@ -27,6 +28,9 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
@@ -54,12 +58,11 @@
 			(copper_finish "HAL lead-free")
 			(dielectric_constraints no)
 		)
-		(pad_to_mask_clearance 0.0508)
-		(solder_mask_min_width 0.1016)
+		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting front back)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_5755757f)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -85,7 +88,6 @@
 			(psnegative no)
 			(psa4output no)
 			(plot_black_and_white yes)
-			(plotinvisibletext no)
 			(sketchpadsonfab no)
 			(plotpadnumbers no)
 			(hidednponfab no)
@@ -94,9 +96,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerber/")
 		)
 	)
 	(net 0 "")
@@ -4470,6 +4472,79 @@
 			)
 		)
 	)
+	(gr_arc
+		(start 132.3848 78.5114)
+		(mid 133.223 78.1304)
+		(end 134.0358 78.5114)
+		(stroke
+			(width 0.18288)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a4669c9-e9f8-427a-8a35-c096d7fd00e8")
+	)
+	(gr_circle
+		(center 133.223 78.5114)
+		(end 133.5024 78.5114)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1c72148a-0762-4827-8161-54ff5deaa35f")
+	)
+	(gr_line
+		(start 132.969 77.9272)
+		(end 132.898988 77.68304)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47dc98bc-2b90-4cba-8cd2-a7a5ef3428cc")
+	)
+	(gr_arc
+		(start 134.0358 78.5114)
+		(mid 133.223 78.8924)
+		(end 132.3848 78.5114)
+		(stroke
+			(width 0.18288)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "81dee827-109e-403d-b072-362caf5761f6")
+	)
+	(gr_line
+		(start 133.477 77.9272)
+		(end 133.547012 77.68304)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f0b10fd-13e1-4eaf-9959-1b7c01bdf505")
+	)
+	(gr_line
+		(start 133.9088 78.105)
+		(end 134.088405 77.925395)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1be29a5-52b9-4c9f-a2c4-c3f78bc4f3ac")
+	)
+	(gr_line
+		(start 132.5372 78.105)
+		(end 132.357595 77.925395)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d63fee6a-1e19-438c-936f-46b35edadf82")
+	)
 	(gr_rect
 		(start 125.349 74.549)
 		(end 148.971 95.631)
@@ -4559,8 +4634,8 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "${TITLE}"
-		(at 137.4648 78.486 0)
+	(gr_text "²C Sensors"
+		(at 134.0866 78.486 0)
 		(layer "F.SilkS")
 		(uuid "df2dd009-b565-47f2-8930-7fd7d3ca48f9")
 		(effects
@@ -4569,6 +4644,7 @@
 				(thickness 0.18288)
 				(bold yes)
 			)
+			(justify left)
 		)
 	)
 	(gr_text "Pressure"
